@@ -79,13 +79,3 @@ npm run db:push               # create the tables
 npm run db:seed               # optional: demo account + sample data
 npm run dev                   # http://localhost:3000
 ```
-
-## Deploy (Vercel + Neon)
-
-1. Push this repo to GitHub.
-2. In Vercel: **Add New → Project →** import the repo.
-3. Add a database: in the Vercel project, open **Storage → Create Database → Neon (Postgres)** and connect it to the project. This sets `DATABASE_URL` automatically. You can also create a free database on neon.tech and add `DATABASE_URL` yourself.
-4. Add the environment variable `JWT_SECRET` (any long random string).
-5. Create the tables. Either paste `schema.sql` into Neon's **SQL Editor** and run it, or put the Neon URL in your local `.env` and run `npm run db:push`.
-6. Load demo data: with the Neon URL in `.env`, run `npm run db:seed`.
-7. Redeploy and open the URL.
