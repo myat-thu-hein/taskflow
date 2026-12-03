@@ -2,7 +2,7 @@
 
 A full-stack to-do list app where each user has their own tasks, organises them into categories, tags teammates, searches and filters, and tracks progress on a dashboard.
 
-**Live demo:** `<your-vercel-url>`. Click **"Try the demo account"** on the login page, or log in with `demo@taskflow.app` / `demo1234`.
+**Live demo:** `https://taskflow-kappa-tawny-22.vercel.app`. Click **"Try the demo account"** on the login page, or log in with `demo@taskflow.app` / `demo1234`.
 
 ## Features
 
