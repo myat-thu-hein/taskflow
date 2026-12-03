@@ -1,4 +1,4 @@
-# TaskFlow: Multi-user To-Do List
+# TaskFlow: To-Do List
 
 A full-stack to-do list app where each user has their own tasks, organises them into categories, tags teammates, searches and filters, and tracks progress on a dashboard.
 
